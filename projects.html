@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Project</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>ADD MY PROJECT</h1>
+    <button class="btn" onclick="back()">Back</button>
+    <form id="projectForm">
+      <input type="text" id="projectName" placeholder="Project Name" required>
+      <textarea id="description" placeholder="Description" required></textarea>
+      
+      <input type="file" id="image" accept="image/*">
+      <button type="submit">Submit</button>
+    </form>
+
+    <h1>MY PROJECT</h1>
+    <div class="project-list" id="projectList"></div>
+  </div>
+
+  <script src="./assets/script/script.js"></script>
+</body>
+</html>
