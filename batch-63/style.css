@@ -1,0 +1,24 @@
+* {
+    margin: 5px;
+    padding: 10px;
+
+}
+p {
+    color: rgb(64, 133, 203);
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.paragraf1 {
+    /* font-size: xx-large; */
+    color: chocolate;
+}
+/* .button {
+    color: red;
+} */
+button {
+    color: aqua;
+}
+button:hover {
+    cursor: pointer;
+}
