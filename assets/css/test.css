@@ -1,0 +1,77 @@
+body {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+.container1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    margin: 10px;
+    padding: 2rem;
+    gap: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: start;
+    max-width: 700px;
+}
+.konten-kiri{
+    width: 50%;
+}
+.btn {
+    background: #1c1f4c;
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 50%;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    transition: 0.3s;
+    border-radius: 5px; /* 5px rounded corners */
+}
+img {
+    margin: auto;
+  border-radius: 5px 5px 0 0;
+  width: 100%;
+}
+.container2 {
+    padding-left: 10px;
+    padding-bottom: 5px; 
+}
+.container1 p {
+    padding-top: -10px;
+}
+
+.test{
+    margin: 20px;
+}
+.users{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+
+    .form-wrapper {
+        width: 500px;
+        margin: auto;
+    }
+
+    @media (max-width: 576px) {
+        .form-wrapper {
+            width: 100%;
+            padding: 15px;
+        }
+    }

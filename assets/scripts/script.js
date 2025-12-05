@@ -16,8 +16,15 @@ function downloadCV() {
 
 const projectForm = document.getElementById('projectForm');
 const projectList = document.getElementById('projectList');
-let projects = [];
-let projectId = 1;
+
+// let projects = [];
+// let projectId = 1;
+
+// LOAD data dari localStorage
+let projects = JSON.parse(localStorage.getItem("projects")) || [];
+
+// Hitung ID terakhir (biar tidak reset ke 1)
+let projectId = projects.length > 0 ? projects[projects.length - 1].id + 1 : 1;
 
 function saveProjects() {
   localStorage.setItem("projects", JSON.stringify(projects));
@@ -41,6 +48,8 @@ projectForm.addEventListener('submit', function(event) {
     image: imageURL
   };
   projects.push(project);
+  console.log(project);
+
   saveProjects();
 
   // Render ulang daftar project
@@ -62,3 +71,6 @@ function renderProjects() {
     `;
   }
 }
+
+// PENTING: render saat halaman dibuka
+renderProjects();

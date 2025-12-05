@@ -1,1 +1,61 @@
-ini halaman contact
+<html>
+    <head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </head>
+
+    <body>
+        <div style="display: flex; justify-content: center; align-content: center; min-height: auto;">
+        <div class="card" style="box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 70%; margin: 10px; padding: 20px;">
+            
+            <form>
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="exampleInputPassword1" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="exampleInputPassword1">
+                </div>
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+
+            <!-- <form>
+                <div class="mb-3">
+                    <label for="nameInput" class="form-label">Name</label>
+                    <input type="email" class="form-control" id="nameInput" aria-describedby="emailHelp">
+                </div>
+                <div style="padding: 10px;">
+                    <label for="emailInput">Email</label>
+                    <input id="emailInput" type="email" placeholder="input your email" />
+                </div>
+                <div style="padding: 10px;">
+                    <label for="position">Position</label>
+                    <select id="position">
+                        <option hidden>Select Option!</option>
+                        <option>Frontend Developer</option>
+                        <option>Backend Developer</option>
+                        <option>Fullstack Developer</option>
+                    </select>
+                </div>
+                <div style="padding: 10px;">
+                    <button type="button" onclick="createData()">
+                        Submit
+                    </button>
+                </div>
+            </form> -->
+        </div>
+        </div>
+
+        <!-- <div style="display: flex; justify-content: center; margin: 10px;">
+            <h3>CONTACT LIST</h3>
+            <div class="contact-list" id="dataGet"></div>
+        </div> -->
+    </body>
+    <script src="./assets/script/contact.js"></script>
+</html>
