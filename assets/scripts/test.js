@@ -2,77 +2,72 @@ function contact(){
     window.location.href = "contact.html"    
 }
 
-// AMBIL ELEMENT
+// ambil elemen
 const userForm = document.getElementById('userForm')
 const userList = document.getElementById('userList')
 
-// STATE MANAGEMENT
-// let users = [] // utk simpan data user
-// let userId = 1 // id utk user
+// state management
+let users = [] // simpan data user
+let userId = 1 // auto increment ID
 
-// LOAD data dari local storage
-let users = JSON.parse(localStorage.getItem("users")) || []
+// LOAD DATA DARI LOCAL STORAGE - GET
 
-// Hitung ID terakhir (biar tidak reset ke 1)
-let userId = users.length > 0 ? users[users.length - 1].id + 1 : 1;
+// HITUNG ID DARI YG DATA TERAKHIR
 
-// function: utk save data user
-function submitUser () {
+
+
+// function save data user
+function submitUser(){
     localStorage.setItem('users', JSON.stringify(users))
 }
 
-// event: utk submit
+// event: utk submit user
 userForm.addEventListener('submit', function(event) {
     event.preventDefault(); // cegah page reload
 
     // ambil value dari form
-    const name = document.getElementById('nameInput').value
-    const password = document.getElementById('inputPass').value
+    const name = document.getElementById("nameInput").value
+    const password = document.getElementById("inputPass").value
 
-    // buat object project
+
+    // buat object masuk ke users
     const user = {
-        id: userId, // auto-increment ID
+        id: userId, 
         name, password
-    };
+    }
 
     // tambah ke array users
     users.push(user)
 
-    console.log("New user added: ",user);
-    console.log("All user: ", users);
+    console.log("New User: ", user);
+    console.log("All User: ", users);
 
-    // simpan ke local storage
     submitUser();
 
-    // render user list
-    renderUsers();
-
     // reset form
-    userForm.reset()
+    userForm.reset();
+
+    renderUsers();
     
-}) 
+})
 
 // FUNCTION: Render User ke HTML
-function renderUsers() {
-    userList.innerHTML = ''// clear existing content
+function renderUsers(){
+    userList.innerHTML = '' // clear existing contec
 
-    // loop semua projects
+    // loop semua users
     for (let i = 0; i < users.length; i++) {
-        const list = users[i];
-
-        // buat HTML utk setiap users
-        userList.innerHTML += `
-            <div class="card">
-                <h4>${list.name}</h4>
-                <a href="detail-user.html?id=${list.id}">Detail</a>
-            </div>
-        `
+        const list = users [i];
         
+        // HTML utk setiap data user
+        userList.innerHTML += `
+                <div class="card">
+                    <h4>${list.name}</h4>
+                    <p>${list.password}</p>
+                    <a href="detail-user.html?id=${list.id[9]}">Detail<a>
+                </div>`
     }
 }
-
-// PENTING: render saat halaman dibuka
-renderUsers();
 
 
 // function getData(e){
@@ -86,7 +81,6 @@ renderUsers();
 
 //     alert("Data berhasil diterima")
 //     changeElement()
-
 // }
 
 // function changeElement(){

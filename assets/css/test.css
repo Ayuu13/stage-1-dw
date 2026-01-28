@@ -21,7 +21,7 @@ body {
 }
 .btn {
     background: #1c1f4c;
-    color: #fff;
+    color: #ffd5d5;
     border: none;
     padding: 0.6rem 1.5rem;
     border-radius: 25px;
@@ -41,8 +41,8 @@ body {
 }
 img {
     margin: auto;
-  border-radius: 5px 5px 0 0;
-  width: 100%;
+    border-radius: 5px 5px 0 0;
+    width: 100%;
 }
 .container2 {
     padding-left: 10px;
